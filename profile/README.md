@@ -1,27 +1,36 @@
-[![Dashio banner with a dark domain-management dashboard background, the Dashio logo, and the headline “Domain lifecycle management — For IT teams, MSPs and growing companies.”](https://github.com/DashioDevs/.github/blob/main/profile/github.png)](https://www.dashio.net)
+<a href="https://dashio.net/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./logo-white.webp">
+    <img src="./logo-black.webp" alt="Dashio" width="160">
+  </picture>
+</a>
 
-## Welcome to Dashio 👋
+European software for compliance, domains and marketing, with transparent pricing and a focus on usability.
 
-**Domain management for teams that need clarity, control, and transparent pricing.**
+We’re a small team in Stuttgart, Germany. We build three products you can use independently.
 
-Domains are critical digital assets. They protect brands, power websites, connect services, and often sit at the center of a company’s online presence.
+| Product | What you can do |
+| --- | --- |
+| [Compliance Portal](https://dashio.net/solutions/compliance) | Assign an owner to an access review, link evidence to ISO 27001 controls and export a review snapshot for your auditor. |
+| [Domains](https://dashio.net/solutions/domains) | Register or transfer domains, manage DNS records and track upcoming renewals. |
+| [Marketing Portal](https://dashio.net/solutions/marketing) (Open Beta) | Reuse UTM presets for campaign links, generate QR codes and publish company email signatures. |
 
-Still, managing them is often harder than it should be: outdated interfaces, unclear workflows, limited team controls, missing configuration guidance, and pricing models that look cheap at first but become expensive at renewal.
+## Public API (beta)
 
-Dashio is built to improve that experience.
+Use the [Dashio API](https://docs.dashio.net/developers) to update DNS records, manage compliance risks or generate QR codes from your own tools. Each API token grants specific permissions in one workspace, which we call a Space.
 
-We start with a modern platform for domains and DNS. Domains can be organized into separate spaces for projects, departments, clients, or business units. Each space can have its own members, permissions, and, where needed, separate billing.
+To list domains and their expiration dates, [create a token](https://docs.dashio.net/developers/quickstart) with the `domains:read` scope and call `GET /api/v1/domains`.
 
-Access can be configured in detail, so people only get the permissions they actually need — for example to view domains, manage DNS records, handle renewals, or work inside a specific space.
+[API reference](https://docs.dashio.net/api/reference) · [OpenAPI specification (JSON)](https://docs.dashio.net/openapi.json)
 
-The base product covers everyday domain management with a clean workflow and fair pricing. Optional add-ons such as privacy protection, DNSSEC, forwarding, and enhanced DNS features can be activated when they make sense.
+## MCP server
 
-## For developers
+[Connect ChatGPT or Claude](https://docs.dashio.net/guides/ai-integrations) to our hosted MCP server at `https://app.dashio.net/mcp`. Sign in with OAuth, choose a Space and grant the permissions you need.
 
-We are working on an open API with public documentation, so teams can manage their domain setup directly from their own tools and workflows.
+With read access to compliance risks, you can ask “Which risks are still open, and how did we score them?”
 
-We are also working on Terraform support for Dashio, making it possible to document and manage domain configurations as code.
+---
 
-Most of our core product development currently happens in private repositories. At the same time, we build on and appreciate open source software. When we create reusable, non-business-critical tools, libraries, or examples, we try to publish them here to give something back and make it easier for developers to support and extend our services.
+We develop most of Dashio in private repositories. Our [public roadmap](https://dashio.net/roadmap) includes plans for a Terraform provider.
 
-Visit [dashio.net/](https://www.dashio.net) to learn more.
+[Website](https://dashio.net/) · [Documentation](https://docs.dashio.net/) · [Imprint](https://dashio.net/legal/imprint) · [Privacy](https://dashio.net/legal/privacy-policy)
