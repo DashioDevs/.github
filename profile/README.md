@@ -1,27 +1,29 @@
-[![Dashio banner with a dark domain-management dashboard background, the Dashio logo, and the headline “Domain lifecycle management — For IT teams, MSPs and growing companies.”](https://github.com/DashioDevs/.github/blob/main/profile/github.png)](https://www.dashio.net)
+[![Dashio. Compliance, domains & marketing. Intuitive software made in the EU.](./github.png)](https://dashio.net/)
 
 ## Welcome to Dashio 👋
 
-**Domain management for teams that need clarity, control, and transparent pricing.**
+**European software for compliance, domains and marketing, with transparent pricing and a focus on usability.**
 
-Domains are critical digital assets. They protect brands, power websites, connect services, and often sit at the center of a company’s online presence.
+We’re a small team in Stuttgart, Germany. We build and run Dashio ourselves. When we design a feature, we think about the person who uses it every day and the colleague who has to pick it up six months later.
 
-Still, managing them is often harder than it should be: outdated interfaces, unclear workflows, limited team controls, missing configuration guidance, and pricing models that look cheap at first but become expensive at renewal.
+“When did you last review access to your production systems?” If you ran the review, you probably remember the date. A colleague filling out a customer’s security questionnaire needs to know where to find the decision and the evidence behind it.
 
-Dashio is built to improve that experience.
+In our Compliance Portal, you can assign an owner to the review and link the evidence to the relevant ISO 27001 control. Your colleague can then check who signed off, see whether a previously approved answer still applies and decide what to share with the customer. The same records help your team prepare for an audit.
 
-We start with a modern platform for domains and DNS. Domains can be organized into separate spaces for projects, departments, clients, or business units. Each space can have its own members, permissions, and, where needed, separate billing.
+Domain management is where we started. Every domain you register or transfer to Dashio belongs to a workspace we call a Space. If you manage domains for several clients, you can set up a Space for each one. A developer can then update DNS records for one client without gaining access to the others’ domains.
 
-Access can be configured in detail, so people only get the permissions they actually need — for example to view domains, manage DNS records, handle renewals, or work inside a specific space.
+Our Marketing Portal, currently in open beta, gives your team a place to share brand assets, manage email signatures and work on campaigns together. If you’re promoting an event in a newsletter and on printed flyers, you can create a tagged link for each channel and turn the flyer link into a branded QR code. Your analytics can then tell the two sources apart.
 
-The base product covers everyday domain management with a clean workflow and fair pricing. Optional add-ons such as privacy protection, DNSSEC, forwarding, and enhanced DNS features can be activated when they make sense.
+You can use each product independently. We publish our prices and plan limits up front. For domains, you can compare today’s registration and renewal prices side by side.
 
 ## For developers
 
-We are working on an open API with public documentation, so teams can manage their domain setup directly from their own tools and workflows.
+Our public API is in beta and covers all three products. If you maintain your own domain inventory, for example, you can give a scheduled job permission to read expiration dates without letting it change DNS records.
 
-We are also working on Terraform support for Dashio, making it possible to document and manage domain configurations as code.
+You can also connect ChatGPT or Claude to our hosted MCP server. You decide which Space your assistant can access and what it can do there. With read access to compliance risks, you can ask which risks are still open and how your team scored them.
 
-Most of our core product development currently happens in private repositories. At the same time, we build on and appreciate open source software. When we create reusable, non-business-critical tools, libraries, or examples, we try to publish them here to give something back and make it easier for developers to support and extend our services.
+Our [documentation](https://docs.dashio.net/) walks you through your first API request and shows you how to connect an assistant. A Terraform provider is on our roadmap.
 
-Visit [dashio.net/](https://www.dashio.net) to learn more.
+Most of our product development happens in private repositories. We rely on open source software every day, and when we build a reusable tool, library or example, we try to share it here.
+
+Visit [dashio.net](https://dashio.net/) to learn more.
